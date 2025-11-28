@@ -1,2 +1,2 @@
-# Sakinni
+# myproject
 Test repo
